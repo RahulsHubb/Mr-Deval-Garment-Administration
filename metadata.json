@@ -1,0 +1,6 @@
+{
+  "name": "MR. DEVAL GARMENTS — Retail POS & Shop Manager",
+  "description": "Internal Retail POS Billing, Variant Inventory, CRM, Purchases, Returns, Expenses, and Business Analytics system for MR. DEVAL GARMENTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
